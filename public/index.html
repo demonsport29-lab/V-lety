@@ -457,7 +457,7 @@
                     </div>
                 </div>
                 
-                <div id="adminPanelWrapper" style="display:block; margin-top:10px;">
+                <div id="adminPanelWrapper" style="display:none; margin-top:10px;">
                     <p class="ey" style="margin-bottom:8px;"><svg class="ti ti-shield-lock" width="1.2em" height="1.2em" aria-hidden="true"  style="color:#ef4444;"><use href="#ti-shield-lock"></use></svg> Speciální sekce</p>
                     <button class="btn bg" style="width:100%; justify-content:center; border:1px solid #ef4444;" onclick="otevritAdminAkce()">
                         <svg class="ti ti-settings" width="1.2em" height="1.2em" aria-hidden="true"  style="margin-right:8px;"><use href="#ti-settings"></use></svg> Správa akcí a událostí (CMS)
@@ -688,7 +688,7 @@
                     <svg class="ti ti-chevron-down" width="1.2em" height="1.2em" aria-hidden="true"  style="font-size:0.8rem; margin-left:4px;"><use href="#ti-chevron-down"></use></svg>
                 </div>
                 <div class="dropdown-menu" id="profileDropdown">
-                    <button class="dropdown-item" onclick="document.getElementById('profileModal').style.display='flex'; toggleProfileDropdown()">
+                    <button class="dropdown-item" onclick="otevritMujProfil(); toggleProfileDropdown()">
                         <span>Můj Profil</span>
                         <svg class="ti ti-user" width="1.2em" height="1.2em" aria-hidden="true" ><use href="#ti-user"></use></svg>
                     </button>
@@ -697,7 +697,7 @@
                         <svg class="ti ti-messages" width="1.2em" height="1.2em" aria-hidden="true" ><use href="#ti-messages"></use></svg>
                     </button>
                     <div class="dropdown-divider"></div>
-                    <button class="dropdown-item" onclick="toggleChatWidget(); toggleProfileDropdown()">
+                    <button class="dropdown-item" onclick="otevritPraveMenu('chat'); toggleProfileDropdown()">
                         <span>Chat a Přátelé</span>
                         <svg class="ti ti-message-circle" width="1.2em" height="1.2em" aria-hidden="true" ><use href="#ti-message-circle"></use></svg>
                     </button>
@@ -955,7 +955,7 @@
     <span class="rd-badge-admin">ADMIN</span>
     <input type="text" id="adminCustomAuthor" class="f" placeholder="Volitelné: jméno autora (nech prázdné pro své jméno)" style="margin:0; font-size:0.82rem; padding:6px 10px;">
 </div>
-<textarea id="wallPostText"
+<textarea id="wallPostText" class="f" rows="3" placeholder="Co máte nového na cestách? Podělte se o tip, fotku nebo hledejte parťáka…" style="margin:0 0 8px 0;"></textarea>
                         <div id="wallAttachedTripPreview" class="attached-trip-chip" style="display:none;"></div>
                         <div class="fb-composer-bar">
                             <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
@@ -1211,10 +1211,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </script>
 
 
-<script src="/js/ui.js" defer></script>
-<script src="/js/social.js?v=5" defer></script>
-<script src="/js/trips.js?v=5" defer></script>
-<script src="/js/app.js?v=5" defer></script>
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
 <script>
 window.spustitAnimaciKaret = function() {
@@ -1273,12 +1270,10 @@ document.addEventListener('DOMContentLoaded', () => {
     </div>
 </aside>
 
-<script src="/js/ui.js?v=7" defer></script>
-<script src="/js/social.js?v=7" defer></script>
-<script src="/js/trips.js?v=7" defer></script>
-<script src="/js/app.js?v=7" defer></script>
-</body>
-</body>
+<script src="/js/ui.js?v=8" defer></script>
+<script src="/js/social.js?v=8" defer></script>
+<script src="/js/trips.js?v=8" defer></script>
+<script src="/js/app.js?v=8" defer></script>
 </body>
 </html>
 
